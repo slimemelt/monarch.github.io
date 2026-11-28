@@ -87,16 +87,6 @@ body {
   width: 0.729%;
 }
 
-.back {
-  border-radius: 999px;
-  transition: transform 0.25s, filter 0.25s;
-}
-
-.back:hover {
-  transform: scale(1.05);
-  filter: brightness(1.15);
-}
-
 .back:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 6px;
